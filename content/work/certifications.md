@@ -2,6 +2,8 @@
 title: "Certifications & Training"
 date: 2026-05-16
 draft: false
+work_shelf: false
+weight: 90
 category: "Credentials"
 role: "LinkedIn Learning"
 period: "2023 - Present"

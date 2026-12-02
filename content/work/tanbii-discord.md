@@ -2,6 +2,7 @@
 title: "Community Management at Tanbii"
 date: 2026-05-16
 draft: false
+weight: 1
 category: "Internship"
 role: "Discord & Community Manager Intern"
 summary: "Coordinated Discord operations and an internship challenge, reviewing approximately 40 contestants and selecting three candidates."

@@ -2,6 +2,7 @@
 title: "Tempest Esports"
 date: 2026-05-16
 draft: false
+weight: 2
 category: "Graduate Project"
 summary: "Developed an esports business concept from marketing research and campaign mockups into a final business plan and 12-slide presentation."
 role: "Esports Business Strategy"

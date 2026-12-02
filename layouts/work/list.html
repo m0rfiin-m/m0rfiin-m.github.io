@@ -1,4 +1,6 @@
 {{ define "main" }}
+{{ $caseStudies := where .Pages "Params.work_shelf" "!=" false }}
+{{ $supporting := where .Pages "Params.work_shelf" "==" false }}
 <div class="container">
     <section class="intro">
         <span class="hero-label">Portfolio &middot; {{ $.Site.Params.school }}</span>
@@ -7,13 +9,32 @@
     </section>
 
     <div class="section-header">
-        <span class="section-title">{{ len .Pages }} {{ if eq (len .Pages) 1 }}project{{ else }}projects{{ end }}</span>
+        <span class="section-title">{{ len $caseStudies }} {{ if eq (len $caseStudies) 1 }}case study{{ else }}case studies{{ end }}</span>
     </div>
 
     <div class="project-grid">
-        {{ range .Pages }}
+        {{ range $caseStudies.ByWeight }}
         {{ partial "project-card.html" . }}
         {{ end }}
     </div>
+
+    {{ with $supporting }}
+    <section class="section-block">
+        <div class="section-header">
+            <div class="section-heading">
+                <span class="section-title">Supporting materials</span>
+                <h2>Credentials and site notes.</h2>
+            </div>
+        </div>
+        <ul class="supporting-list">
+            {{ range .ByWeight }}
+            <li>
+                <a href="{{ .Permalink }}">{{ .Title }}</a>
+                {{ with .Params.category }}<span class="supporting-meta">{{ . }}</span>{{ end }}
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+    {{ end }}
 </div>
 {{ end }}
