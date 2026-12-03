@@ -11,7 +11,7 @@ I wanted to understand how companies like Netflix, Riot Games, and Sony think ab
 
 The first months of the program pushed me to think more clearly about what I actually bring to the table. Brand positioning, audience strategy, and personal brand development are not abstract concepts when you have to apply them to yourself. I had to evaluate my professional identity honestly and figure out how to communicate it to someone who does not already know me.
 
-That process surfaced something I had not articulated well before. My experience managing a nearly 16,000 member Discord community at Tanbii is not just community management experience. It is data-driven operations experience. It is cross-team communication experience. It is understanding what an audience actually wants versus what looks good in a report. Those are skills that transfer directly into entertainment business roles, I just had not been framing them that way.
+That process surfaced something I had not articulated well before. My experience moderating an approximately 15,000 member Discord community at Tanbii is not just community management experience. It is data-driven operations experience. It is cross-team communication experience. It is understanding what an audience actually wants versus what looks good in a report. Those are skills that transfer directly into entertainment business roles, I just had not been framing them that way.
 
 That is what this program is fixing. Not my experience, but how I present it.
 

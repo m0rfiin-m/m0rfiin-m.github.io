@@ -4,17 +4,17 @@ date: 2026-05-16
 draft: false
 weight: 1
 category: "Internship"
-role: "Discord & Community Manager Intern"
-summary: "Coordinated Discord operations and an internship challenge, reviewing approximately 40 contestants and selecting three candidates."
+role: "Discord Moderator Intern"
+summary: "Moderated a Discord community of approximately 15,000 members and led a four-category internship challenge for about 40 contestants, selecting three finalists."
 period: "February 2025 - June 2025"
 tags: ["community management", "discord", "content strategy", "data analytics", "web3", "gaming", "engagement strategy"]
 ---
 
-Tanbii is a Web3 gaming and sustainability platform. From February through June 2025, I worked as a Discord and Community Manager intern, supporting daily operations for a community of approximately 15,921 members.
+Tanbii is a Web3 gaming and sustainability platform. From February through June 2025, I worked as a Discord Moderator Intern, supporting daily operations for a community of approximately 15,000 members.
 
 ## Results
 
-- Managed a multi-category internship challenge, reviewed work from approximately 40 contestants, and selected three candidates for internship roles
+- Led a four-category internship challenge for about 40 contestants, managing promotion, surveys, and selection of three finalists
 - Coordinated community initiatives across marketing, game development, social media, executive, and finance teams
 - Collected member feedback, addressed concerns, and escalated issues through regular reporting
 
