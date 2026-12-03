@@ -12,7 +12,7 @@ Through my graduate coursework, I developed Tempest Esports, a proposed FPS orga
 
 My customer support work also informs how I approach operations: document the issue, explain the next step clearly, and coordinate an escalation when needed. Across community and business projects, I focus on keeping information organized and helping people follow through.
 
-I hold the HubSpot Social Media Marketing and LinkedIn Marketing Labs certifications. My portfolio brings together internship experience and academic projects in community operations, esports, and digital strategy.
+I hold the HubSpot Social Media Marketing and LinkedIn Marketing Labs certifications, with additional LinkedIn Learning coursework listed under [Certifications & Training](/work/certifications/). My portfolio brings together internship experience and academic projects in community operations, esports, and digital strategy.
 
 [Explore my work](/work/) or [view my resume](/resume/).
 

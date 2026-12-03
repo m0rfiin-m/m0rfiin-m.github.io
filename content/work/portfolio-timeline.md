@@ -2,7 +2,9 @@
 title: "Digital Leadership Portfolio Timeline"
 date: 2026-05-16
 draft: false
-category: "Strategy"
+work_shelf: false
+weight: 91
+category: "Site notes"
 role: "Personal Brand Development"
 period: "September 2025 - October 2026"
 tags: ["portfolio", "personal brand", "content strategy", "planning"]
