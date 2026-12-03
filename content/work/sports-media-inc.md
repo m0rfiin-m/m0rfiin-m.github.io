@@ -6,11 +6,11 @@ weight: 4
 category: "Internship"
 role: "Esports League Development Volunteer Intern"
 summary: "Supported esports league development work with confidential contract, event, and planning materials. Public detail is limited by client confidentiality."
-period: "Dates pending confirmation"
+period: "June 2025 – December 2025"
 tags: ["esports", "league development", "event operations", "sponsorship", "operations"]
 ---
 
-Sports Media Inc is a sports marketing agency with an esports division. I worked there as an Esports League Development Volunteer Intern. The homepage already names this internship; this draft starts the portfolio page so the resume claim has a place to live once dates and discloseable detail are locked.
+Sports Media Inc is a sports marketing agency with an esports division. From June through December 2025, I worked there as an Esports League Development Volunteer Intern. The homepage already names this internship; this draft starts the portfolio page so the resume claim has a matching case study once Marco approves publish.
 
 Much of the day-to-day work involved confidential client materials. I am keeping this page honest about what I can and cannot show.
 
@@ -37,6 +37,5 @@ This internship sat between community operations experience at Tanbii and gradua
 
 ## Open before publishing
 
-- Confirm employment dates (resume HTML and an older conflict draft still disagree; leave both untouched until Marco decides)
 - Decide whether any redacted process artifacts can be added
 - Drop `draft: true` only after Marco approves publish
