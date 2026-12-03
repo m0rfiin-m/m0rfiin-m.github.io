@@ -5,13 +5,13 @@ draft: false
 tags: ["community management", "discord", "gaming", "web3", "engagement strategy"]
 ---
 
-During my February–June 2025 internship at Tanbii, I managed a community competition that connected members with potential internship roles. I reviewed work from approximately 40 contestants and selected three candidates.
+During my February–June 2025 internship at Tanbii, I managed a community competition that connected members with potential internship roles. I reviewed work from approximately 40 contestants and selected three finalists.
 
 The project brought together the parts of community work I enjoy most: clear instructions, coordination across teams, and a concrete outcome for participants.
 
 ## The Purpose
 
-Tanbii had a Discord community of nearly 16,000 members. The internship challenge gave interested members a structured way to show their skills and gave the organization work samples to review when selecting candidates.
+Tanbii had a Discord community of approximately 15,000 members. The internship challenge gave interested members a structured way to show their skills and gave the organization work samples to review when selecting finalists.
 
 My responsibility was to manage the challenge and keep the submission and review process organized. I coordinated with teams across the organization and reported progress as the work moved toward selection.
 
